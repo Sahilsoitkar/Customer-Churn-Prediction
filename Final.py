@@ -3,6 +3,8 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 
+
+
 # 1. Page Configuration (Must be the first Streamlit command)
 st.set_page_config(page_title="Customer Churn Prediction", page_icon="📡", layout="wide", initial_sidebar_state="collapsed")
 
